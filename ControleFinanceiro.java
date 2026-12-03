@@ -1,4 +1,4 @@
-import java.util.Scanner;
+  import java.util.Scanner;
 
 public class ControleFinanceiro {
     public static void main(String[] args) {
@@ -41,6 +41,22 @@ public class ControleFinanceiro {
                     // Arrume 1: Verifique se 'valorReceita' é menor ou igual a zero.
                         // Se for, mostre uma mensagem de erro.
                         // Senão, some 'valorReceita' nas variáveis 'saldo' e 'totalReceitas' e avise que deu certo.
+
+                    if (valorReceita <=0){
+                    
+                    System.out.println("Sua conta esta sem saldo. Tente de novo mais tarde");
+
+
+                    }
+
+                    else {
+
+                    valorReceita = saldo + totalReceitas;
+
+                    System.out.println("Saldo positivo");
+
+
+                    }
 
                     break;
 
