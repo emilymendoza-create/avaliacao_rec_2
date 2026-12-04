@@ -76,6 +76,37 @@ public class ControleFinanceiro {
                         // - Some 'valorDespesa' em 'totalDespesas'
                         // - Adicione na lista: historicoDespesas = historicoDespesas + " - " + nomeDespesa + ": R$ " + valorDespesa + "\n";
 
+                    if (valorDespesa <= 0) {
+
+                    System.out.println("Valor indisponível");
+
+             } else if (valorDespesa > saldo) {
+
+                    System.out.println("O seu saldo é insuficiente");
+
+             } else {
+
+                    saldo -= valorDespesa;
+                    totalDespesas += valorDespesa;
+
+                    historicoDespesas = historicoDespesas
+                    + " - " + nomeDespesa
+                    + ": R$ " + valorDespesa + "\n";
+
+                    System.out.println("Despesa paga com sucesso!");
+
+            }
+
+
+
+
+
+
+
+
+
+
+
                     break;
 
                 case 3:
@@ -88,6 +119,27 @@ public class ControleFinanceiro {
 
                     // Arrume 3: Se 'valorMeta' <= 0, mostre erro.
                         // Senão, guarde 'valorMeta' na variável 'objetivoMeta' e mostre mensagem de sucesso.
+
+
+                    if (valorMeta <= 0) {
+
+                    System.out.println("Erro: Valor da meta inválido!");
+
+               } else {
+
+                    objetivoMeta = valorMeta;
+
+                    System.out.println("Meta configurada com sucesso!");
+
+               }
+
+
+
+
+
+
+
+
 
                     break;
 
