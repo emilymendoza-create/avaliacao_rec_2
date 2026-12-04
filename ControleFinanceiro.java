@@ -80,11 +80,11 @@ public class ControleFinanceiro {
 
                     System.out.println("Valor indisponível");
 
-             } else if (valorDespesa > saldo) {
+                    } else if (valorDespesa > saldo) {
 
                     System.out.println("O seu saldo é insuficiente");
 
-             } else {
+                    } else {
 
                     saldo -= valorDespesa;
                     totalDespesas += valorDespesa;
@@ -95,7 +95,7 @@ public class ControleFinanceiro {
 
                     System.out.println("Despesa paga com sucesso!");
 
-            }
+                    }
 
 
 
@@ -123,15 +123,15 @@ public class ControleFinanceiro {
 
                     if (valorMeta <= 0) {
 
-                    System.out.println("Erro: Valor da meta inválido!");
+                    System.out.println("Valor da meta inválido");
 
-               } else {
+                    } else {
 
                     objetivoMeta = valorMeta;
 
-                    System.out.println("Meta configurada com sucesso!");
+                    System.out.println("Meta aprovada com sucesso!");
 
-               }
+                    }
 
 
 
